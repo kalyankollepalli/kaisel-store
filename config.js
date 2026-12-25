@@ -1,61 +1,121 @@
 /**
- * KAISEL Store Configuration
+ * KAISEL Full Brand Website Configuration
  * --------------------------------------------------------------
  * Edit this file to swap product photos, update pricing/copy,
- * connect live Razorpay payments, or link an order webhook.
+ * add your Instagram handle, connect live Razorpay payments,
+ * or link an order/contact webhook.
  */
 window.KAISEL_CONFIG = {
   brand: {
     name: 'KAISEL',
-    eyebrow: 'ESSENTIAL DROP · 01',
-    tagline: 'Minimal oversized essentials.',
+    eyebrow: 'DROP 01 · 2026',
+    tagline: 'Minimal oversized essentials designed for everyday wear.',
     supportEmail: 'orders@kaisel.in',
+    location: 'India · Pan-India Delivery',
+    instagramHandle: '@kaisel',
+    instagramUrl: 'https://instagram.com/', // Replace with your real Instagram profile URL
     copyrightYear: 2026
   },
 
-  product: {
-    id: 'kaisel-oversized-black-01',
-    name: 'Oversized Black T-Shirt',
-    shortName: 'KAISEL Oversized Tee',
-    colorName: 'Obsidian Black',
-    colorHex: '#121212',
-    price: 399,
-    compareAtPrice: null, // Optional: e.g. 699 to show subtle strike-through MRP
+  hero: {
+    eyebrow: 'ESSENTIAL DROP · 01',
+    headline: 'Essentials,\noversized.',
+    subtitle: 'Heavyweight matte silhouettes crafted for quiet confidence. Flat pricing, delivered across India.',
+    image: 'assets/hero-banner.jpg',
+    imageAlt: 'KAISEL campaign lookbook featuring the oversized matte black t-shirt against warm architectural concrete',
+    primaryCta: 'Shop Drop 01',
+    secondaryCta: 'View Lookbook'
+  },
+
+  /**
+   * Store Catalog
+   * Add, edit, or reorder products here. Replace files in /assets
+   * with your own product photos (keeping the same filenames).
+   */
+  catalog: [
+    {
+      id: 'kaisel-oversized-black-01',
+      name: 'Oversized Black T-Shirt',
+      shortName: 'Oversized Black Tee',
+      badge: 'Flagship',
+      colorName: 'Obsidian Black',
+      colorHex: '#121212',
+      price: 399,
+      compareAtPrice: null,
+      featured: true,
+      description:
+        'Cut in a relaxed drop-shoulder silhouette with a wide boxy torso and structured ribbed collar. Built for effortless everyday wear with understated KAISEL branding on the chest and upper back.',
+      images: [
+        { src: 'assets/tee-front.jpg', alt: 'KAISEL Oversized Black T-Shirt — front lookbook view', label: 'Front' },
+        { src: 'assets/tee-back.jpg', alt: 'KAISEL Oversized Black T-Shirt — back lookbook view', label: 'Back' },
+        { src: 'assets/tee-flatlay.jpg', alt: 'KAISEL Oversized Black T-Shirt — flat-lay studio view', label: 'Flat Lay' },
+        { src: 'assets/tee-detail.jpg', alt: 'KAISEL Oversized Black T-Shirt — collar and woven neck label close-up', label: 'Detail' }
+      ]
+    },
+    {
+      id: 'kaisel-oversized-bone-01',
+      name: 'Oversized Bone T-Shirt',
+      shortName: 'Oversized Bone Tee',
+      badge: 'New',
+      colorName: 'Warm Bone',
+      colorHex: '#EAE3D6',
+      price: 399,
+      compareAtPrice: null,
+      featured: false,
+      description:
+        'Our signature boxy drop-shoulder silhouette in a warm alabaster bone tone with a crisp black minimalist chest mark.',
+      images: [
+        { src: 'assets/tee-bone.jpg', alt: 'KAISEL Oversized Bone T-Shirt — front studio view', label: 'Bone Front' },
+        { src: 'assets/tee-detail.jpg', alt: 'KAISEL ribbed collar and woven neck label detail', label: 'Detail' }
+      ]
+    },
+    {
+      id: 'kaisel-duo-pack-01',
+      name: 'Essential Duo Pack',
+      shortName: 'Duo Pack (Black + Bone)',
+      badge: 'Save ₹49',
+      colorName: 'Obsidian + Bone',
+      colorHex: 'linear-gradient(135deg, #121212 50%, #EAE3D6 50%)',
+      price: 749,
+      compareAtPrice: 798,
+      featured: false,
+      splitImages: ['assets/tee-front.jpg', 'assets/tee-bone.jpg'],
+      description:
+        'Both core Drop 01 tees in one bundle — one Obsidian Black and one Warm Bone oversized tee in your chosen size.',
+      images: [
+        { src: 'assets/tee-front.jpg', alt: 'KAISEL Essential Duo Pack — Obsidian Black tee', label: 'Black' },
+        { src: 'assets/tee-bone.jpg', alt: 'KAISEL Essential Duo Pack — Warm Bone tee', label: 'Bone' }
+      ]
+    }
+  ],
+
+  lookbook: [
+    { src: 'assets/hero-banner.jpg', alt: 'Concrete daylight campaign — Obsidian Black tee', caption: '01 · Campaign Study', span: 'wide' },
+    { src: 'assets/tee-front.jpg', alt: 'Studio front silhouette — Obsidian Black', caption: '02 · Front Silhouette', span: 'tall' },
+    { src: 'assets/tee-bone.jpg', alt: 'Studio front silhouette — Warm Bone', caption: '03 · Warm Bone Edition', span: 'tall' },
+    { src: 'assets/tee-back.jpg', alt: 'Studio back drape — subtle KAISEL upper back mark', caption: '04 · Back Drape', span: 'normal' },
+    { src: 'assets/tee-flatlay.jpg', alt: 'Flat-lay construction view showing boxy cut', caption: '05 · Flat Construction', span: 'normal' },
+    { src: 'assets/tee-detail.jpg', alt: 'Macro ribbed collar and woven KAISEL neck label', caption: '06 · Label & Rib Detail', span: 'wide-short' }
+  ],
+
+  about: {
+    eyebrow: 'About KAISEL',
+    title: 'Stripped back to what stays.',
+    paragraphs: [
+      'KAISEL started with a simple standard: an oversized t-shirt should hold its shape, feel substantial on the shoulder, and cost what it should — without loud graphics or inflated markups.',
+      'Every Drop 01 piece is cut with a relaxed boxy drape, dense ribbed crew collar, and understated wordmark branding. Designed to pair effortlessly with everything already in your rotation.'
+    ],
+    image: 'assets/tee-detail.jpg',
+    imageAlt: 'Close-up of the woven KAISEL neck label and ribbed cotton collar'
+  },
+
+  shared: {
     currency: '₹',
     currencyCode: 'INR',
     shippingFee: 0,
-    shippingLabel: 'Free',
     maxQuantity: 10,
     defaultSize: 'L',
     sizes: ['S', 'M', 'L', 'XL', 'XXL'],
-    description:
-      'Cut in a relaxed drop-shoulder silhouette with a wide boxy torso and structured ribbed collar. Built for effortless everyday wear with understated KAISEL branding on the chest and upper back.',
-    /**
-     * Product photos — replace the files inside /assets with your own photos
-     * (keeping the same filenames) or update these paths directly.
-     */
-    images: [
-      {
-        src: 'assets/tee-front.jpg',
-        alt: 'KAISEL Oversized Black T-Shirt — front lookbook view',
-        label: 'Front'
-      },
-      {
-        src: 'assets/tee-back.jpg',
-        alt: 'KAISEL Oversized Black T-Shirt — back lookbook view',
-        label: 'Back'
-      },
-      {
-        src: 'assets/tee-flatlay.jpg',
-        alt: 'KAISEL Oversized Black T-Shirt — flat-lay studio view',
-        label: 'Flat Lay'
-      },
-      {
-        src: 'assets/tee-detail.jpg',
-        alt: 'KAISEL Oversized Black T-Shirt — collar and woven neck label close-up',
-        label: 'Detail'
-      }
-    ],
     sizeChart: {
       note: 'Relaxed oversized fit. Stick to your regular size for a boxy drape, or size down one for a closer fit.',
       rows: [
@@ -74,7 +134,7 @@ window.KAISEL_CONFIG = {
           'Boxy oversized fit with dropped shoulders',
           'High-density ribbed crew neck collar',
           'Minimal front chest & upper-back KAISEL print',
-          'Pre-shrunk, bio-washed matte black finish'
+          'Pre-shrunk, bio-washed matte finish'
         ]
       },
       {
@@ -100,14 +160,8 @@ window.KAISEL_CONFIG = {
 
   /**
    * Live Online Payments & Order Routing
-   * --------------------------------------------------------------
-   * 1. razorpayKeyId: Paste your live or test Razorpay Key ID (e.g. "rzp_live_xxxxx").
-   *    When empty, checkout runs in interactive Demo Mode so you can preview the full flow.
-   * 2. upiId: Optional merchant UPI ID (e.g. "kaisel@oksbi") to show direct UPI pay intent.
-   * 3. whatsappNumber: Optional digits with country code (e.g. "919876543210") to let
-   *    customers send their order receipt straight to your WhatsApp after checkout.
-   * 4. orderWebhookUrl: Optional endpoint (Formspree, Google Apps Script, Make, or API)
-   *    that receives a JSON POST for every confirmed order.
+   * Paste your Razorpay Key ID (e.g. "rzp_live_xxxxx") to activate live payments.
+   * Note: Verify Razorpay payment signatures on a server before fulfilling orders.
    */
   payments: {
     razorpayKeyId: '',
@@ -115,6 +169,7 @@ window.KAISEL_CONFIG = {
     themeColor: '#0D0D0D',
     upiId: '',
     whatsappNumber: '',
-    orderWebhookUrl: ''
+    orderWebhookUrl: '',
+    contactWebhookUrl: ''
   }
 };
