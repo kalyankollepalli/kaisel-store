@@ -12,17 +12,18 @@ window.KAISEL_CONFIG = {
     tagline: 'Minimal oversized essentials designed for everyday wear.',
     supportEmail: 'orders@kaisel.in',
     location: 'India · Pan-India Delivery',
-    instagramHandle: '@kaisel',
-    instagramUrl: 'https://instagram.com/', // Replace with your real Instagram profile URL
+    instagramHandle: '@Kaisel.wear',
+    instagramUrl: 'https://www.instagram.com/kaisel.wear/',
+    logoImage: 'assets/kaisel-logo.png',
     copyrightYear: 2026
   },
 
   hero: {
     eyebrow: 'ESSENTIAL DROP · 01',
-    headline: 'Essentials,\noversized.',
-    subtitle: 'Heavyweight matte silhouettes crafted for quiet confidence. Flat pricing, delivered across India.',
-    image: 'assets/hero-banner.jpg',
-    imageAlt: 'KAISEL campaign lookbook featuring the oversized matte black t-shirt against warm architectural concrete',
+    headline: 'Kaisel — perfect designs for you',
+    subtitle: 'Heavyweight oversized essentials starting at ₹399. Free delivery across India.',
+    image: 'assets/kaisel-logo.png',
+    imageAlt: 'Kaisel — perfect designs for you',
     primaryCta: 'Shop Drop 01',
     secondaryCta: 'View Lookbook'
   },

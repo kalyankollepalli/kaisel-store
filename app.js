@@ -284,10 +284,13 @@
     el.heroImg.src = hero.image;
     el.heroImg.alt = hero.imageAlt;
     el.heroEyebrow.textContent = hero.eyebrow;
-    el.heroHeadline.textContent = hero.headline;
     el.heroSub.textContent = hero.subtitle;
     el.heroPrimaryCta.textContent = hero.primaryCta;
     el.heroSecondaryCta.textContent = hero.secondaryCta;
+    const heroIgLink = $('hero-ig-link');
+    const heroIgText = $('hero-ig-text');
+    if (heroIgLink) heroIgLink.href = brand.instagramUrl;
+    if (heroIgText) heroIgText.textContent = brand.instagramHandle;
 
     el.aboutImg.src = about.image;
     el.aboutImg.alt = about.imageAlt;
@@ -305,7 +308,9 @@
     el.drawerIg.href = brand.instagramUrl;
     el.drawerIg.textContent = `Instagram ${brand.instagramHandle}`;
 
-    el.footerBrand.textContent = brand.name;
+    if (!el.footerBrand.querySelector('img')) {
+      el.footerBrand.textContent = brand.name;
+    }
     el.footerTagline.textContent = brand.tagline;
     el.footerEmailLink.href = `mailto:${brand.supportEmail}`;
     el.footerEmailLink.textContent = brand.supportEmail;
