@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>KAISEL — Oversized Black T-Shirt | ₹399</title>
+  <meta name="description" content="Shop the KAISEL Oversized Black T-Shirt — heavyweight combed cotton, boxy drop-shoulder fit, sizes S to XXL at ₹399 with free shipping across India." />
+  <meta name="theme-color" content="#F8F7F4" />
+  <meta property="og:title" content="KAISEL — Oversized Black T-Shirt (₹399)" />
+  <meta property="og:description" content="Minimalist oversized black t-shirt in sizes S–XXL. Free delivery across India. Online payment checkout." />
+  <meta property="og:type" content="product" />
+  <meta property="og:image" content="assets/tee-front.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0D0D'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='sans-serif' font-weight='700' font-size='34' fill='%23FFFFFF'%3EK%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Minimal Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <span class="header-meta" id="header-drop-label">Drop 01</span>
+      <a href="#top" class="brand-wordmark" id="brand-wordmark" aria-label="KAISEL Home">KAISEL</a>
+      <div class="header-actions">
+        <button type="button" class="header-btn" id="open-last-order-btn" aria-label="View recent order">
+          <span class="order-dot" aria-hidden="true"></span>
+          <span>Order</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="store-main" id="top">
+    <section class="product-layout" aria-label="Product showcase and purchase">
+      <!-- Image Gallery -->
+      <div class="gallery-col">
+        <div class="gallery-stage">
+          <div class="gallery-track" id="gallery-track" role="region" aria-label="Product photos" tabindex="0"></div>
+          <button type="button" class="gallery-nav prev" id="gallery-prev-btn" aria-label="Previous photo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <button type="button" class="gallery-nav next" id="gallery-next-btn" aria-label="Next photo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+          <span class="gallery-counter" id="gallery-counter">1 / 4</span>
+        </div>
+        <div class="gallery-progress" id="gallery-progress" aria-hidden="true"></div>
+        <div class="gallery-thumbs" id="gallery-thumbs" role="tablist" aria-label="Choose product photo"></div>
+      </div>
+
+      <!-- Purchase Panel -->
+      <div class="details-col">
+        <p class="eyebrow" id="product-eyebrow">Essential Drop · 01</p>
+        <h1 class="product-title" id="product-title">Oversized Black T-Shirt</h1>
+
+        <div class="price-row">
+          <span class="price-main tabular" id="product-price">₹399</span>
+          <span class="price-compare tabular hidden" id="product-compare-price"></span>
+          <span class="price-note">Incl. of all taxes · Free delivery</span>
+        </div>
+
+        <p class="product-desc" id="product-desc"></p>
+
+        <hr class="divider" />
+
+        <!-- Color -->
+        <div>
+          <div class="option-header">
+            <span class="option-label">Color<span class="option-value" id="product-color-name">Obsidian Black</span></span>
+          </div>
+          <div class="color-display">
+            <span class="color-swatch" id="product-color-swatch" aria-hidden="true"></span>
+            <span id="product-color-label">Obsidian Black</span>
+          </div>
+        </div>
+
+        <!-- Size Selector -->
+        <div class="size-block">
+          <div class="option-header">
+            <span class="option-label">Size<span class="option-value" id="selected-size-label">L</span></span>
+            <button type="button" class="size-guide-link" id="open-size-guide-btn">Size guide</button>
+          </div>
+          <div class="size-grid" id="size-grid" role="radiogroup" aria-label="Select size"></div>
+          <p class="fit-hint" id="fit-hint">Relaxed oversized fit — S to XXL available.</p>
+        </div>
+
+        <!-- Quantity + Buy Now -->
+        <div class="purchase-controls">
+          <div class="qty-stepper" aria-label="Quantity">
+            <button type="button" class="qty-btn" id="qty-dec-btn" aria-label="Decrease quantity">−</button>
+            <span class="qty-value" id="qty-value" aria-live="polite">1</span>
+            <button type="button" class="qty-btn" id="qty-inc-btn" aria-label="Increase quantity">+</button>
+          </div>
+          <button type="button" class="btn-primary" id="buy-now-btn">
+            <span id="buy-now-label">Buy Now — ₹399</span>
+          </button>
+        </div>
+
+        <!-- Trust Highlights -->
+        <ul class="assurance-list" aria-label="Store highlights">
+          <li class="assurance-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1" y="3" width="15" height="13"></rect>
+              <polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+            <span>Free India<br />Delivery</span>
+          </li>
+          <li class="assurance-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="1"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+            <span>UPI &amp; Card<br />Payment</span>
+          </li>
+          <li class="assurance-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="23 4 23 10 17 10"></polyline>
+              <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+            </svg>
+            <span>7-Day Size<br />Exchange</span>
+          </li>
+        </ul>
+
+        <!-- Details Accordions -->
+        <div class="accordion-group" id="accordion-group"></div>
+      </div>
+    </section>
+
+    <!-- Minimalist Spec Strip -->
+    <section class="editorial-section" aria-label="Garment highlights">
+      <div class="editorial-header">
+        <h2 class="editorial-title">Built for the everyday uniform</h2>
+        <span class="editorial-sub">KAISEL · 01</span>
+      </div>
+      <div class="specs-grid">
+        <div class="spec-cell">
+          <span class="spec-k">Silhouette</span>
+          <span class="spec-v">Oversized Boxy</span>
+        </div>
+        <div class="spec-cell">
+          <span class="spec-k">Material</span>
+          <span class="spec-v">100% Cotton</span>
+        </div>
+        <div class="spec-cell">
+          <span class="spec-k">Size Range</span>
+          <span class="spec-v">S — XXL</span>
+        </div>
+        <div class="spec-cell">
+          <span class="spec-k">Price</span>
+          <span class="spec-v tabular">₹399 Flat</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-brand" id="footer-brand">KAISEL</span>
+      <div class="footer-links">
+        <button type="button" id="footer-size-guide-btn">Size Guide</button>
+        <button type="button" id="footer-shipping-btn">Shipping</button>
+        <button type="button" id="footer-returns-btn">Returns</button>
+        <a href="mailto:orders@kaisel.in" id="footer-email-link">Contact</a>
+      </div>
+      <p class="footer-copy" id="footer-copy">© 2026 KAISEL. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Bottom Purchase Bar -->
+  <div class="sticky-bar" id="sticky-bar" aria-hidden="true">
+    <div class="sticky-meta">
+      <span class="sticky-title" id="sticky-title">KAISEL Oversized Tee</span>
+      <span class="sticky-sub tabular" id="sticky-sub">Size L · ₹399</span>
+    </div>
+    <button type="button" class="btn-primary" id="sticky-buy-btn">Buy Now</button>
+  </div>
+
+  <!-- 2-Step Checkout Modal / Bottom Sheet -->
+  <div class="modal-backdrop" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true">
+    <div class="sheet">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <div class="sheet-title-wrap">
+          <button type="button" class="sheet-back-btn hidden" id="checkout-back-btn" aria-label="Back to delivery details">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+          <h2 class="sheet-title" id="checkout-title">Order Details</h2>
+        </div>
+        <button type="button" class="sheet-close" id="checkout-close-btn" aria-label="Close checkout">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="checkout-steps" aria-label="Checkout progress">
+        <div class="step-pill active" id="step-pill-1"><span class="step-num">1</span><span>Address</span></div>
+        <div class="step-pill" id="step-pill-2"><span class="step-num">2</span><span>Payment</span></div>
+        <div class="step-pill" id="step-pill-3"><span class="step-num">3</span><span>Done</span></div>
+      </div>
+
+      <div class="sheet-body" id="checkout-body">
+        <!-- Step 1: Delivery Form -->
+        <form id="order-form" novalidate>
+          <div class="mini-summary">
+            <img src="assets/tee-front.jpg" alt="" class="mini-thumb" id="checkout-thumb" />
+            <div class="mini-info">
+              <p class="mini-name" id="checkout-item-name">KAISEL Oversized Black T-Shirt</p>
+              <p class="mini-meta" id="checkout-item-meta">Obsidian Black · Size L · Qty 1</p>
+            </div>
+            <span class="mini-price" id="checkout-item-price">₹399</span>
+          </div>
+
+          <div class="form-stack">
+            <div class="field" id="field-name">
+              <label for="customer-name">Full Name</label>
+              <input class="field-input" type="text" id="customer-name" name="name" placeholder="e.g. Aarav Sharma" autocomplete="name" required />
+              <span class="field-error" id="error-name">Please enter your full name.</span>
+            </div>
+
+            <div class="field" id="field-phone">
+              <label for="customer-phone">Phone Number</label>
+              <div class="phone-wrap">
+                <span class="phone-prefix">+91</span>
+                <input class="field-input" type="tel" id="customer-phone" name="phone" placeholder="10-digit mobile number" inputmode="numeric" maxlength="10" autocomplete="tel-national" required />
+              </div>
+              <span class="field-error" id="error-phone">Enter a valid 10-digit Indian mobile number.</span>
+            </div>
+
+            <div class="field" id="field-address">
+              <label for="customer-address">Delivery Address</label>
+              <textarea class="field-textarea" id="customer-address" name="address" placeholder="House / Flat no., building, street, area, landmark" autocomplete="street-address" required></textarea>
+              <span class="field-error" id="error-address">Please enter your complete delivery address.</span>
+            </div>
+
+            <div class="form-row-2">
+              <div class="field" id="field-pincode">
+                <label for="customer-pincode">Pincode</label>
+                <input class="field-input tabular" type="text" id="customer-pincode" name="pincode" placeholder="e.g. 400001" inputmode="numeric" maxlength="6" autocomplete="postal-code" required />
+                <span class="field-hint" id="pincode-hint">6-digit postal code</span>
+                <span class="field-error" id="error-pincode">Enter a valid 6-digit Indian pincode.</span>
+              </div>
+
+              <div class="field" id="field-city">
+                <label for="customer-city">City / State</label>
+                <input class="field-input" type="text" id="customer-city" name="city" placeholder="Auto-filled or type" autocomplete="address-level2" />
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <!-- Step 2: Online Payment -->
+        <div id="payment-step" class="hidden">
+          <div class="recap-card">
+            <div class="recap-head">
+              <span class="recap-label">Delivering to</span>
+              <button type="button" class="recap-edit" id="edit-address-btn">Edit</button>
+            </div>
+            <p class="recap-line" id="recap-name-phone"></p>
+            <p class="recap-line muted" id="recap-address-pin"></p>
+          </div>
+
+          <div class="pay-notice" id="demo-payment-notice">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+            <span><strong>Preview Payment Mode:</strong> No real money is charged. Add your Razorpay Key ID in <code>config.js</code> to accept live UPI, Card &amp; Netbanking payments.</span>
+          </div>
+
+          <p class="option-label" style="margin: 0 0 10px;">Select Online Payment Method</p>
+          <div class="pay-methods" id="pay-methods" role="radiogroup" aria-label="Payment method">
+            <!-- UPI -->
+            <div class="pay-option selected" data-method="upi">
+              <button type="button" class="pay-radio-row" role="radio" aria-checked="true" id="pay-opt-upi">
+                <span class="pay-radio-dot" aria-hidden="true"></span>
+                <span class="pay-option-text">
+                  <span class="pay-option-title">UPI</span>
+                  <span class="pay-option-sub">Google Pay, PhonePe, Paytm, BHIM</span>
+                </span>
+              </button>
+              <div class="pay-option-panel">
+                <div class="upi-apps" aria-label="Quick UPI app">
+                  <button type="button" class="upi-chip active" data-upi-app="GPay">GPay</button>
+                  <button type="button" class="upi-chip" data-upi-app="PhonePe">PhonePe</button>
+                  <button type="button" class="upi-chip" data-upi-app="Paytm">Paytm</button>
+                </div>
+                <div class="field" id="field-upi-id">
+                  <label for="upi-id-input">UPI ID (Optional in demo)</label>
+                  <input class="field-input" type="text" id="upi-id-input" placeholder="yourname@okaxis" autocomplete="off" />
+                  <span class="field-error" id="error-upi">Enter a valid UPI ID (e.g. name@upi).</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Card -->
+            <div class="pay-option" data-method="card">
+              <button type="button" class="pay-radio-row" role="radio" aria-checked="false" id="pay-opt-card">
+                <span class="pay-radio-dot" aria-hidden="true"></span>
+                <span class="pay-option-text">
+                  <span class="pay-option-title">Credit / Debit Card</span>
+                  <span class="pay-option-sub">Visa, Mastercard, RuPay</span>
+                </span>
+              </button>
+              <div class="pay-option-panel">
+                <div class="form-stack" style="gap: 11px;">
+                  <div class="field" id="field-card-num">
+                    <label for="card-num-input">Card Number</label>
+                    <input class="field-input tabular" type="text" id="card-num-input" placeholder="4111 1111 1111 1111" inputmode="numeric" maxlength="19" autocomplete="off" />
+                    <span class="field-error" id="error-card-num">Enter a valid card number (preview only).</span>
+                  </div>
+                  <div class="form-row-2">
+                    <div class="field" id="field-card-exp">
+                      <label for="card-exp-input">Expiry (MM/YY)</label>
+                      <input class="field-input tabular" type="text" id="card-exp-input" placeholder="12/28" inputmode="numeric" maxlength="5" autocomplete="off" />
+                    </div>
+                    <div class="field" id="field-card-cvv">
+                      <label for="card-cvv-input">CVV</label>
+                      <input class="field-input tabular" type="password" id="card-cvv-input" placeholder="•••" inputmode="numeric" maxlength="4" autocomplete="off" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Netbanking -->
+            <div class="pay-option" data-method="netbanking">
+              <button type="button" class="pay-radio-row" role="radio" aria-checked="false" id="pay-opt-netbanking">
+                <span class="pay-radio-dot" aria-hidden="true"></span>
+                <span class="pay-option-text">
+                  <span class="pay-option-title">Netbanking</span>
+                  <span class="pay-option-sub">HDFC, ICICI, SBI, Axis &amp; more</span>
+                </span>
+              </button>
+              <div class="pay-option-panel">
+                <div class="field">
+                  <label for="bank-select">Choose Bank</label>
+                  <select class="field-select" id="bank-select">
+                    <option value="HDFC Bank">HDFC Bank</option>
+                    <option value="ICICI Bank">ICICI Bank</option>
+                    <option value="State Bank of India">State Bank of India</option>
+                    <option value="Axis Bank">Axis Bank</option>
+                    <option value="Kotak Mahindra Bank">Kotak Mahindra Bank</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="price-breakdown">
+            <div class="breakdown-row">
+              <span id="breakdown-item-label">Oversized Black Tee (L × 1)</span>
+              <span class="tabular" id="breakdown-subtotal">₹399</span>
+            </div>
+            <div class="breakdown-row">
+              <span>Shipping</span>
+              <span class="free-tag">Free</span>
+            </div>
+            <div class="breakdown-row total">
+              <span>Total Payable</span>
+              <span class="tabular" id="breakdown-total">₹399</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Step 3: Confirmed -->
+        <div id="confirm-step" class="confirm-view hidden">
+          <div class="confirm-icon-wrap" aria-hidden="true">
+            <svg class="confirm-check" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 12.5L9.5 17L19 7.5"></path>
+            </svg>
+          </div>
+          <h3 class="confirm-title" id="confirm-title">Order Confirmed</h3>
+          <p class="confirm-sub" id="confirm-sub">Thank you for shopping with KAISEL. We’ll update you on dispatch.</p>
+
+          <div class="order-id-box">
+            <span id="confirm-order-id" class="tabular">KSL-000000</span>
+            <button type="button" class="copy-id-btn" id="copy-order-id-btn">Copy</button>
+          </div>
+
+          <div class="confirm-details" id="confirm-details"></div>
+
+          <span class="demo-pill hidden" id="confirm-demo-pill">Preview order — no real payment processed</span>
+
+          <div class="confirm-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn-secondary hidden" id="whatsapp-order-btn">Send Order on WhatsApp</a>
+            <button type="button" class="btn-primary" id="continue-shopping-btn" style="width: 100%;">Back to Store</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="sheet-footer" id="checkout-footer">
+        <button type="button" class="btn-primary" id="checkout-action-btn" style="width: 100%;">Continue to Payment — ₹399</button>
+        <p class="secure-line">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="11" width="18" height="11" rx="1"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <span id="secure-footer-text">Encrypted online checkout</span>
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Size Guide Modal -->
+  <div class="modal-backdrop" id="size-guide-modal" role="dialog" aria-modal="true" aria-labelledby="size-guide-title" aria-hidden="true">
+    <div class="sheet">
+      <div class="sheet-handle" aria-hidden="true"></div>
+      <div class="sheet-header">
+        <h2 class="sheet-title" id="size-guide-title">Size Guide</h2>
+        <button type="button" class="sheet-close" id="size-guide-close-btn" aria-label="Close size guide">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="sheet-body">
+        <div class="unit-toggle" role="group" aria-label="Measurement unit">
+          <button type="button" class="unit-btn active" id="unit-in-btn" data-unit="in">Inches</button>
+          <button type="button" class="unit-btn" id="unit-cm-btn" data-unit="cm">CM</button>
+        </div>
+        <table class="size-table" aria-label="Oversized t-shirt measurements">
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>Chest</th>
+              <th>Length</th>
+              <th>Shoulder</th>
+            </tr>
+          </thead>
+          <tbody id="size-guide-tbody"></tbody>
+        </table>
+        <p class="guide-note" id="size-guide-note"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Zoomed product photo" aria-hidden="true">
+    <button type="button" class="lightbox-close" id="lightbox-close-btn" aria-label="Close preview">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <button type="button" class="lightbox-nav prev" id="lightbox-prev-btn" aria-label="Previous photo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 18 9 12 15 6"></polyline>
+      </svg>
+    </button>
+    <img src="" alt="" id="lightbox-img" />
+    <button type="button" class="lightbox-nav next" id="lightbox-next-btn" aria-label="Next photo">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="9 18 15 12 9 6"></polyline>
+      </svg>
+    </button>
+    <span class="lightbox-caption" id="lightbox-caption"></span>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
